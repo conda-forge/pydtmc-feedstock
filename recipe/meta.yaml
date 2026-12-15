@@ -11,7 +11,7 @@ source:
   sha256: cb2a2439636bbf62df0fc18db7c0df91d73903a86ba9caa8b0097584ee84be97
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
 
@@ -19,10 +19,10 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - setuptools
+    - setuptools >=77.0.3
   run:
     - python >={{ python_min }}
-    - matplotlib-base
+    - matplotlib-base >=3.10
     - networkx
     - numpy
     - scipy
