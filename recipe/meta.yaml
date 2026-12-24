@@ -1,5 +1,5 @@
 {% set name = "PyDTMC" %}
-{% set version = "11.1.0" %}
+{% set version = "12.0.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pydtmc/pydtmc-{{ version }}.tar.gz
-  sha256: cb2a2439636bbf62df0fc18db7c0df91d73903a86ba9caa8b0097584ee84be97
+  sha256: a3d99733ba2879887e5a64d7cb4fddf09d3f62c0bdf702a26096a5c458e40e5c
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
 
